@@ -39,6 +39,7 @@ body {
   border-bottom-right-radius: var(--borderRadius);
   border-top-right-radius: var(--borderRadius);
   width: 500px;
+  fill: var(--accent);
 }
 
 .left-side {
@@ -47,6 +48,7 @@ body {
 
 .left-side > h1 {
   color: var(--mainHeadingOrStats);
+  font-size: 36px;
 }
 
 .left-side > p {
@@ -60,11 +62,15 @@ span {
 
 .stats {
   display: flex;
-  gap: 30px;
+  gap: 50px;
   margin-top: 60px;
-  font-family: "Lexend Deca", sans-serif;
 }
 
 .stats > div > h2 {
   color: var(--mainHeadingOrStats);
+}
+
+.stats > div > p {
+  font-family: "Lexend Deca";
+  font-size: 12px;
 }
