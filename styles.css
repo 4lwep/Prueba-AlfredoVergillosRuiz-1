@@ -35,10 +35,28 @@ body {
   border-radius: var(--borderRadius);
 }
 
-.card > img {
+.right-side {
+  position: relative;
+  background-color: red;
+  z-index: 2000;
+}
+
+.right-side > img {
   border-bottom-right-radius: var(--borderRadius);
   border-top-right-radius: var(--borderRadius);
+  height: 100%;
+  z-index: -1;
 }
+
+/*.image-filter {
+  position: absolute;
+  top: 0;
+  left: 0;
+  background-color: var(--accent);
+  filter: opacity(70%);
+  width: 500px;
+  height: 500px;
+}*/
 
 .left-side {
   padding: 70px;
